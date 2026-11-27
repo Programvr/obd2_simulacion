@@ -1,0 +1,3 @@
+grpcio>=1.60
+protobuf>=4.0
+fmpy>=0.3.20

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<fmiModelDescription fmiVersion="2.0" modelName="OBDReplay" guid="2018876c-162e-4906-9f2c-1c092bd0ed81" author="obd2_simulacion" generationDateAndTime="2026-11-26T23:55:05Z" variableNamingConvention="flat" generationTool="unifmu">
+  <CoSimulation modelIdentifier="unifmu" needsExecutionTool="true" canNotUseMemoryManagementFunctions="false" canHandleVariableCommunicationStepSize="true" />
+  <ModelVariables>
+    <ScalarVariable name="accelerator_pos_d" valueReference="0" variability="continuous" causality="output" initial="calculated">
+      <Real />
+    </ScalarVariable>
+    <ScalarVariable name="coolant_temp" valueReference="1" variability="continuous" causality="output" initial="calculated">
+      <Real />
+    </ScalarVariable>
+    <ScalarVariable name="engine_load" valueReference="2" variability="continuous" causality="output" initial="calculated">
+      <Real />
+    </ScalarVariable>
+    <ScalarVariable name="fuel_rail_pressure_direct" valueReference="3" variability="continuous" causality="output" initial="calculated">
+      <Real />
+    </ScalarVariable>
+    <ScalarVariable name="intake_pressure" valueReference="4" variability="continuous" causality="output" initial="calculated">
+      <Real />
+    </ScalarVariable>
+    <ScalarVariable name="intake_temp" valueReference="5" variability="continuous" causality="output" initial="calculated">
+      <Real />
+    </ScalarVariable>
+    <ScalarVariable name="maf" valueReference="6" variability="continuous" causality="output" initial="calculated">
+      <Real />
+    </ScalarVariable>
+    <ScalarVariable name="rpm" valueReference="7" variability="continuous" causality="output" initial="calculated">
+      <Real />
+    </ScalarVariable>
+  </ModelVariables>
+  <ModelStructure>
+    <Outputs>
+      <Unknown index="1" dependencies="" />
+      <Unknown index="2" dependencies="" />
+      <Unknown index="3" dependencies="" />
+      <Unknown index="4" dependencies="" />
+      <Unknown index="5" dependencies="" />
+      <Unknown index="6" dependencies="" />
+      <Unknown index="7" dependencies="" />
+      <Unknown index="8" dependencies="" />
+    </Outputs>
+    <InitialUnknowns>
+      <Unknown index="1" dependencies="" />
+      <Unknown index="2" dependencies="" />
+      <Unknown index="3" dependencies="" />
+      <Unknown index="4" dependencies="" />
+      <Unknown index="5" dependencies="" />
+      <Unknown index="6" dependencies="" />
+      <Unknown index="7" dependencies="" />
+      <Unknown index="8" dependencies="" />
+    </InitialUnknowns>
+  </ModelStructure>
+</fmiModelDescription>
